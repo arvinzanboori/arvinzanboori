@@ -1,12 +1,28 @@
 # Hi, I’m Arvin Zanboori 👋
 
-**Python developer**
+### Python Developer · Computer Vision · Inventor
 
-## 🚀 Projects
+I build practical Python projects, from AI classroom monitoring to banking logic.
 
-| Project | Description | Tech |
-| --- | --- | --- |
-| [Student Focus Detection](https://github.com/arvinzanboori/Student-Focus-Detection) | AI-based student focus and classroom activity detection | Python, OpenCV, MediaPipe, TensorFlow, Flask |
+## 🚀 Featured Projects
+
+### 🎓 [Student Focus Detection](https://github.com/arvinzanboori/Student-Focus-Detection)
+
+AI-based system for detecting student focus and classroom activity.
+
+`Python` `OpenCV` `MediaPipe` `TensorFlow` `Flask`
+
+### 🏦 [DejeBank](https://github.com/arvinzanboori/dejebank)
+
+Persian console banking simulator with risk scoring for suspicious transfers.
+
+`Python` `Jupyter` `JSON`
+
+## 🛠️ Toolbox
+
+**Languages:** Python · JavaScript · HTML · CSS  
+**AI & Vision:** TensorFlow · OpenCV · MediaPipe  
+**Web:** Flask
 
 ## 🏆 Achievements
 
